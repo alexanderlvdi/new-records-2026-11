@@ -7,7 +7,7 @@ exact integer arithmetic. The checkers do not depend on the code that found the 
 
 | folder | result | previous best | checker |
 |---|---|---|---|
-| `erdos-gyarfas-f6` | f(6) <= 9300 (cubic graph, no cycles of length 4, 8, 16, 32, 64) | 32640 (Garcia, arXiv:2609.04686) | `checker_fk.py` |
+| `erdos-gyarfas-f6` | f(6) <= 8692 (cubic graph, no cycles of length 4, 8, 16, 32, 64) | 10522 (Henry, Zenodo preprint; before that 32640, Garcia, arXiv:2609.04686) | `checker_fk.py` |
 | `hales-jewett` | HJ(10,2) >= 29312, HJ(6,3) >= 8012, HJ(11,2) >= 63612, HJ(12,2) >= 99992, HJ(13,2) >= 319982, HJ(14,2) >= 448170, HJ(15,2) >= 915042 | 18434, 6552, 36872, 93188, 189188, 447944, 914778 (Mouhib's repo, arXiv:2611.22205) | `check_hj.py` |
 | `matmul-3x12x16` | <3,12,16> with 431 products over the integers | 432 (FastMatrixMultiplication table, integer and ternary columns) | `check_scheme.py` |
 | `tcount-gf2-5` | T-count 47 for the GF(2^5) multiplier, Vandaele branch | 49 (arXiv:2603.29894, Table I) | `check_tcount.py` |

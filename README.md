@@ -1,31 +1,47 @@
 # New records, November 2026
 
-Four computer-checked results (ten bounds in all) that improve published bounds in combinatorics, matrix
-multiplication and quantum circuit compilation. Each folder has the certificate, a short README with the claim
-and the previous best (with where I read it), and a checker that uses only the Python standard library and
-exact integer arithmetic. The checkers do not depend on the code that found the certificates.
+These are results from an AI research system I built that runs around the clock, looks for open problems with
+exactly checkable answers, and keeps a result only after independent checks pass. This page is kept up to date
+as new results are verified.
+
+## All results
+
+| result | previous best | proof |
+|---|---|---|
+| Cap set capacity > 2.2296 | 2.2292 (Lu, 2026); before that 2.2202 (DeepMind FunSearch) | listed in [Terence Tao's table of optimization constants, row 4a](https://teorth.github.io/optimizationproblems/constants/4a.html) |
+| 19 improved covering arrays (strength 2, 3 and 4) | the public covering array tables | [merged into ca-tools, PR #87](https://github.com/chrispbsmolen/ca-tools/pull/87) |
+| Hales-Jewett: 10 new lower bounds, up to HJ(18,2) >= 23646674 | e.g. HJ(18,2) >= 8525262 | `hales-jewett/` in this repo |
+| Schur number S(8) >= 5382 | 5372 | `schur-s8/` in this repo |
+| Erdős-Gyárfás f(6) <= 8692 | 10522 | `erdos-gyarfas-f6/` in this repo |
+| <3,12,16> matrix multiplication with 431 products over the integers | 432 | `matmul-3x12x16/` in this repo |
+| T-count 47 for the GF(2^5) multiplier | 49 | `tcount-gf2-5/` in this repo |
+
+The folders in this repo hold the certificate for each result, a short README with the claim and the previous
+best (with where I read it), and a checker that uses only the Python standard library and exact integer
+arithmetic. The checkers do not depend on the code that found the certificates.
 
 | folder | result | previous best | checker |
 |---|---|---|---|
 | `erdos-gyarfas-f6` | f(6) <= 8692 (cubic graph, no cycles of length 4, 8, 16, 32, 64) | 10522 (Henry, Zenodo preprint; before that 32640, Garcia, arXiv:2609.04686) | `checker_fk.py` |
-| `hales-jewett` | HJ(10,2) >= 29312, HJ(6,3) >= 8012, HJ(11,2) >= 63612, HJ(12,2) >= 99992, HJ(13,2) >= 319982, HJ(14,2) >= 448170, HJ(15,2) >= 915042 | 18434, 6552, 36872, 93188, 189188, 447944, 914778 (Mouhib's repo, arXiv:2611.22205) | `check_hj.py` |
+| `hales-jewett` | HJ(t,2) for t = 10..18 and HJ(6,3); see the folder for all ten values | Mouhib's repo, arXiv:2611.22205 | `check_hj.py` |
+| `schur-s8` | S(8) >= 5382 | 5372 (arXiv:2610.31362) | `check_schur.py` |
 | `matmul-3x12x16` | <3,12,16> with 431 products over the integers | 432 (FastMatrixMultiplication table, integer and ternary columns) | `check_scheme.py` |
 | `tcount-gf2-5` | T-count 47 for the GF(2^5) multiplier, Vandaele branch | 49 (arXiv:2603.29894, Table I) | `check_tcount.py` |
 
-Previous bests were read from the live sources on 28 Nov 2026.
+Previous bests were read from the live sources on 28-29 Nov 2026.
 
 ## Verifying
 
     sh verify_all.sh
 
-runs everything (about half a minute, mostly the Hales–Jewett check) and ends with `ALL PASS`. Each folder also has
+runs everything (about a minute, mostly the Hales–Jewett check) and ends with `ALL PASS`. Each folder also has
 its own `verify.sh`. Every `verify.sh` also runs a damaged or invalid input that has to be rejected, so a
 checker that accepts everything would be noticed. Needs python3 (3.8 or newer); gcc is optional and only used
 for one extra cross-check of the graph.
 
-## What these are and are not
+## Scope
 
-These are bounds for single table entries, not breakthroughs. Some gaps are small (HJ(14,2) and HJ(15,2) improve by
+These are bounds for single table entries, not breakthroughs. Some gaps are small (HJ(14,2) improves by
 well under 0.1%; the matrix multiplication scheme saves one product, and only in the integer column, since 428
 is already known over the rationals). The Erdős–Gyárfás result is a bound on f(6); it says nothing about the
 conjecture. For the Hales–Jewett cells the checker tests the criterion from Mouhib's paper (Proposition 3); it
@@ -36,5 +52,5 @@ checked. Better values may exist that I have not seen.
 
 Search and verification were done with help from AI tools (Claude, DeepSeek and others). The constructions
 build on Garcia's vertex-replacement construction and Royle's cage tables (f(6)), Mouhib's power-residue
-colourings (Hales–Jewett), the FastMatrixMultiplication catalogue (matrix multiplication), and the VarTODD
+colourings (Hales–Jewett), the width-10 template of arXiv:2607.15034 and McKenna's S(6) colouring (Schur), the FastMatrixMultiplication catalogue (matrix multiplication), and the VarTODD
 paper and code by Fisher et al. (T-count).

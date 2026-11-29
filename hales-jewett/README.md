@@ -16,21 +16,28 @@ write out the colouring of [t]^p (too large) and it does not re-prove the propos
 | (6, 3) | 8012 | 8011 | 6552 | Mouhib's certificate repo |
 | (11, 2) | 63612 | 63611 | 36872 | Mouhib's certificate repo |
 | (12, 2) | 99992 | 99991 | 93188 | Mouhib's certificate repo |
-| (13, 2) | 319982 | 319981 | 189188 | Mouhib's certificate repo |
+| (13, 2) | 340688 | 340687 | 189188 | Mouhib's certificate repo |
 | (14, 2) | 448170 | 448169 | 447944 | Mouhib's certificate repo |
-| (15, 2) | 915042 | 915041 | 914778 | Mouhib's certificate repo |
+| (15, 2) | 1560540 | 1560539 | 914778 | Mouhib's certificate repo |
+| (16, 2) | 5652650 | 5652649 | 2079072 | Mouhib's certificate repo |
+| (17, 2) | 11766218 | 11766217 | 4363244 | Mouhib's certificate repo |
+| (18, 2) | 23646674 | 23646673 | 8525262 | Mouhib's certificate repo |
+
+Added 29 Nov 2026: (16, 2), (17, 2) and (18, 2), and better certificates for (13, 2) and (15, 2) (they were 319982 and
+915042 in the first version of this folder). These came from a wider search over primes and primitive roots with a
+difference-set rule for choosing S.
 
 "Mouhib's certificate repo" is github.com/ysmouhib/hj-vdw-reproducibility (`certificates/algebraic.json` and the
 README's blow-up table), read on 28 Nov 2026 with no open pull requests. In that repo the best value for (6, 3) is 6552, from a
 blow-up of a two-colour cell; the paper's own table has 6200 for (6, 3), 15662 for (10, 2) and 32174 for (11, 2).
 Cells with t >= 12 are only in the repo (it says they are new in a forthcoming preprint), not in the arXiv v1
-table. The (14, 2) and (15, 2) improvements are small (0.05% and 0.03%); the others are larger.
+table. The (14, 2) improvement is small (0.05%); the others are larger, and (16, 2) to (18, 2) are more than 2.5 times the previous values.
 
-**Files.** `certificates.json` (the seven certificates), `check_hj.py`, `verify.sh`.
+**Files.** `certificates.json` (the ten certificates), `check_hj.py`, `verify.sh`.
 
 **Verify.** `python3 check_hj.py certificates.json` (about 20 seconds). It first runs four controls (a bad set, a
 non-primitive g, a composite p, which must fail, and a row from the paper's Table 1, which must pass), then checks
-all seven certificates and prints `VERDICT: PASS`.
+all ten certificates and prints `VERDICT: PASS`.
 
 **Limits.** These are lower bounds for single cells only. Larger values may exist for the same cells; we did not
 search above these primes exhaustively.

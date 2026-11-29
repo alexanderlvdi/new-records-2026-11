@@ -1,6 +1,6 @@
-# Balanced hypergraph partitions on three titan23 circuits
+# Balanced hypergraph partitions on titan23 circuits
 
-Three partitions that cut fewer nets than the best entries on the UCSD / ABKGroup hypergraph partitioning
+Four partitions that cut fewer nets than the best entries on the UCSD / ABKGroup hypergraph partitioning
 leaderboard (https://vlsicad.ucsd.edu/partitioning/), for the same circuit, number of blocks k and balance
 tolerance eps (2 percentage points).
 
@@ -9,6 +9,11 @@ tolerance eps (2 percentage points).
 | LU230 | 3 | 2 | 4616 | 4648 (TritonPart, eps 2 entry) |
 | SLAM_spheric | 3 | 2 | 2634 | 2677 (K-SpecPart, eps 2 entry) |
 | sparcT1_core | 4 | 2 | 2168 | 2174 (FastPart No KEP, eps 2 entry) |
+| LU230 | 4 | 1 | 5304 | 5405 (FastPart No KEP, eps 1 entry) |
+
+The LU230 k=4 partition at eps 1 was read against the leaderboard on 24 Nov 2026 (eps 1: 5405, eps 2: 5538).
+The entries with looser tolerance (5, 10, 20: 5233, 5125, 4806) were scored at eps 1 and all break the balance
+bounds, so none of them is a legal competitor. Its file is `LU230_k4_eps1_cut5304.part`, found with the same method.
 
 The leaderboard page was read on 29 Nov 2026. Its data was byte-identical (sha256 80427024...) to the copies
 read on 24 Nov 2026 and 28 Nov 2026. Entries with a looser tolerance (5, 10, 20) were downloaded and scored at

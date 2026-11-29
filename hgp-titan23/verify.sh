@@ -15,3 +15,4 @@ run() {  # graph part k eps cut
 run LU230.hgr.gz LU230_k3_eps2_cut4616.part 3 2 4616
 run SLAM_spheric.hgr.gz SLAM_spheric_k3_eps2_cut2634.part 3 2 2634
 run sparcT1_core.hgr.gz sparcT1_core_k4_eps2_cut2168.part 4 2 2168
+run LU230.hgr.gz LU230_k4_eps1_cut5304.part 4 1 5304

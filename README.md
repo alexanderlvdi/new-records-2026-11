@@ -15,7 +15,7 @@ as new results are verified.
 | Erdős-Gyárfás f(6) <= 8692 | 10522 | `erdos-gyarfas-f6/` in this repo |
 | <3,12,16> matrix multiplication with 431 products over the integers | 432 | `matmul-3x12x16/` in this repo |
 | T-count 47 for the GF(2^5) multiplier | 49 | `tcount-gf2-5/` in this repo |
-| Hypergraph partitions on three titan23 circuits: LU230 k=3 cut 4616, SLAM_spheric k=3 cut 2634, sparcT1_core k=4 cut 2168 (eps 2) | 4648, 2677, 2174 (UCSD/ABKGroup partitioning leaderboard) | `hgp-titan23/` in this repo |
+| Hypergraph partitions on titan23 circuits: LU230 k=4 eps 1 cut 5304, LU230 k=3 cut 4616, SLAM_spheric k=3 cut 2634, sparcT1_core k=4 cut 2168 (eps 2) | 5405, 4648, 2677, 2174 (UCSD/ABKGroup partitioning leaderboard) | `hgp-titan23/` in this repo |
 
 The folders in this repo hold the certificate for each result, a short README with the claim and the previous
 best (with where I read it), and a checker that uses only the Python standard library and exact integer
@@ -28,7 +28,7 @@ arithmetic. The checkers do not depend on the code that found the certificates.
 | `schur-s8` | S(8) >= 5382 | 5372 (arXiv:2610.31362) | `check_schur.py` |
 | `matmul-3x12x16` | <3,12,16> with 431 products over the integers | 432 (FastMatrixMultiplication table, integer and ternary columns) | `check_scheme.py` |
 | `tcount-gf2-5` | T-count 47 for the GF(2^5) multiplier, Vandaele branch | 49 (arXiv:2603.29894, Table I) | `check_tcount.py` |
-| `hgp-titan23` | balanced partitions with 4616 (LU230, k=3), 2634 (SLAM_spheric, k=3) and 2168 (sparcT1_core, k=4) cut nets at eps 2 | 4648, 2677, 2174 (leaderboard at vlsicad.ucsd.edu/partitioning) | `check_hgp.py` |
+| `hgp-titan23` | balanced partitions with 5304 (LU230, k=4, eps 1), 4616 (LU230, k=3), 2634 (SLAM_spheric, k=3) and 2168 (sparcT1_core, k=4) cut nets at eps 2 | 5405, 4648, 2677, 2174 (leaderboard at vlsicad.ucsd.edu/partitioning) | `check_hgp.py` |
 
 Previous bests were read from the live sources on 28-29 Nov 2026.
 

@@ -10,7 +10,7 @@ as new results are verified.
 |---|---|---|
 | Cap set capacity > 2.2296 | 2.2292 (Lu, 2026); before that 2.2202 (DeepMind FunSearch) | listed in [Terence Tao's table of optimization constants, row 4a](https://teorth.github.io/optimizationproblems/constants/4a.html) |
 | 19 improved covering arrays (strength 2, 3 and 4) | the public covering array tables | [merged into ca-tools, PR #87](https://github.com/chrispbsmolen/ca-tools/pull/87) |
-| Hales-Jewett: 10 new lower bounds, up to HJ(18,2) >= 23646674 | e.g. HJ(18,2) >= 8525262 | `hales-jewett/` in this repo |
+| Hales-Jewett: 11 new lower bounds, up to HJ(19,2) >= 23699972 | e.g. HJ(19,2) >= 8525262 (the HJ(18,2) entry) | `hales-jewett/` in this repo |
 | Schur number S(8) >= 5382 | 5372 | `schur-s8/` in this repo |
 | Erdős-Gyárfás f(6) <= 8692 | 10522 | `erdos-gyarfas-f6/` in this repo |
 | <3,12,16> matrix multiplication with 431 products over the integers | 432 | `matmul-3x12x16/` in this repo |
@@ -24,7 +24,7 @@ arithmetic. The checkers do not depend on the code that found the certificates.
 | folder | result | previous best | checker |
 |---|---|---|---|
 | `erdos-gyarfas-f6` | f(6) <= 8692 (cubic graph, no cycles of length 4, 8, 16, 32, 64) | 10522 (Henry, Zenodo preprint; before that 32640, Garcia, arXiv:2609.04686) | `checker_fk.py` |
-| `hales-jewett` | HJ(t,2) for t = 10..18 and HJ(6,3); see the folder for all ten values | Mouhib's repo, arXiv:2611.22205 | `check_hj.py` |
+| `hales-jewett` | HJ(t,2) for t = 10..19 and HJ(6,3) | Mouhib's repo, arXiv:2611.22205 | `check_hj.py` |
 | `schur-s8` | S(8) >= 5382 | 5372 (arXiv:2610.31362) | `check_schur.py` |
 | `matmul-3x12x16` | <3,12,16> with 431 products over the integers | 432 (FastMatrixMultiplication table, integer and ternary columns) | `check_scheme.py` |
 | `tcount-gf2-5` | T-count 47 for the GF(2^5) multiplier, Vandaele branch | 49 (arXiv:2603.29894, Table I) | `check_tcount.py` |

@@ -70,17 +70,17 @@ def check(r, p, g, S):
         return False, "S has repeated residues mod p"
     if len({s % 2 for s in S}) < 2:
         return False, "weights all have the same parity"
-    ind = [0] * p          # discrete log base g; ind[0] unused
+    ind = bytearray(p)     # ind[x] = (discrete log of x base g) mod r; ind[0] unused
     x = 1
     for e in range(p - 1):
-        ind[x] = e
+        ind[x] = e % r
         x = x * g % p
     for y in range(p):
         seen = set()
         for s in Sm:
             z = (y + s) % p
             if z:
-                seen.add(ind[z] % r)
+                seen.add(ind[z])
                 if len(seen) >= 2:
                     break
         if len(seen) < 2:

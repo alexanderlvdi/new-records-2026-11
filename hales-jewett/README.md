@@ -22,7 +22,10 @@ write out the colouring of [t]^p (too large) and it does not re-prove the propos
 | (16, 2) | 5652650 | 5652649 | 2079072 | Mouhib's certificate repo |
 | (17, 2) | 11766218 | 11766217 | 4363244 | Mouhib's certificate repo |
 | (18, 2) | 23646674 | 23646673 | 8525262 | Mouhib's certificate repo |
+| (19, 2) | 23699972 | 23699971 | 8525262 (the (18, 2) value) | Mouhib's certificate repo |
 
+Added 30 Nov 2026: (19, 2). The repo has no row for t = 19, so the comparison value is its (18, 2) entry, since HJ(t, r)
+does not decrease as t grows. The new bound is 23699972, about 0.2% above the (18, 2) bound of this folder.
 Added 29 Nov 2026: (16, 2), (17, 2) and (18, 2), and better certificates for (13, 2) and (15, 2) (they were 319982 and
 915042 in the first version of this folder). These came from a wider search over primes and primitive roots with a
 difference-set rule for choosing S.
@@ -33,11 +36,11 @@ blow-up of a two-colour cell; the paper's own table has 6200 for (6, 3), 15662 f
 Cells with t >= 12 are only in the repo (it says they are new in a forthcoming preprint), not in the arXiv v1
 table. The (14, 2) improvement is small (0.05%); the others are larger, and (16, 2) to (18, 2) are more than 2.5 times the previous values.
 
-**Files.** `certificates.json` (the ten certificates), `check_hj.py`, `verify.sh`.
+**Files.** `certificates.json` (the eleven certificates), `check_hj.py`, `verify.sh`.
 
-**Verify.** `python3 check_hj.py certificates.json` (about 20 seconds). It first runs four controls (a bad set, a
+**Verify.** `python3 check_hj.py certificates.json` (about a minute). It first runs four controls (a bad set, a
 non-primitive g, a composite p, which must fail, and a row from the paper's Table 1, which must pass), then checks
-all ten certificates and prints `VERDICT: PASS`.
+all eleven certificates and prints `VERDICT: PASS`.
 
 **Limits.** These are lower bounds for single cells only. Larger values may exist for the same cells; we did not
 search above these primes exhaustively.

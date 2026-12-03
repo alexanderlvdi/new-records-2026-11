@@ -10,7 +10,7 @@ as new results are verified.
 |---|---|---|
 | Cap set capacity > 2.2296 | 2.2292 (Lu, 2026); before that 2.2202 (DeepMind FunSearch) | listed in [Terence Tao's table of optimization constants, row 4a](https://teorth.github.io/optimizationproblems/constants/4a.html) |
 | 19 improved covering arrays (strength 2, 3 and 4) | the public covering array tables | [merged into ca-tools, PR #87](https://github.com/chrispbsmolen/ca-tools/pull/87) |
-| Hales-Jewett: 12 new lower bounds, up to HJ(19,2) >= 23699972 and HJ(17,3) >= 39999914 | e.g. HJ(19,2) >= 8525262 (the HJ(18,2) entry); HJ(17,3) >= 11766218 (the HJ(17,2) entry) | `hales-jewett/` in this repo |
+| Hales-Jewett: 12 new lower bounds, up to HJ(19,2) >= 23951378 and HJ(17,3) >= 39999914 | e.g. HJ(19,2) >= 23699972 (earlier entry, Mouhib repo); HJ(17,3) >= 11766218 (the HJ(17,2) entry) | `hales-jewett/` in this repo |
 | Schur number S(8) >= 5382 | 5372 | `schur-s8/` in this repo |
 | Erdős-Gyárfás f(6) <= 8692 | 10522 | `erdos-gyarfas-f6/` in this repo |
 | <3,12,16> matrix multiplication with 431 products over the integers | 432 | `matmul-3x12x16/` in this repo |

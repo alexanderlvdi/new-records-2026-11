@@ -22,9 +22,10 @@ write out the colouring of [t]^p (too large) and it does not re-prove the propos
 | (16, 2) | 5652650 | 5652649 | 2079072 | Mouhib's certificate repo |
 | (17, 2) | 11766218 | 11766217 | 4363244 | Mouhib's certificate repo |
 | (18, 2) | 23646674 | 23646673 | 8525262 | Mouhib's certificate repo |
-| (19, 2) | 23699972 | 23699971 | 8525262 (the (18, 2) value) | Mouhib's certificate repo |
+| (19, 2) | 23951378 | 23951377 | 23699972 | Mouhib's repo README (lists the earlier entry of this folder), read 3 Dec 2026 |
 | (17, 3) | 39999914 | 39999913 | no three-colour entry for t >= 11; 11766218 from (17, 2) | Mouhib's certificate repo |
 
+Added 3 Dec 2026: (19, 2) improved to p = 23951377 with g = 5 and 19 residues. The 30 Nov value 23699972 was the best known entry; Mouhib's repo README lists it, and no larger (19, 2) value was found there on 3 Dec 2026. The new bound is about 1.1% above it.
 Added 3 Dec 2026: (17, 3), with p = 39999913, g = 5 and 17 residues. The repo has no three-colour record for t >= 11 (its
 largest is (10, 3) = 592598, re-read on 3 Dec 2026, no open pull requests). HJ(t, r) does not decrease as r grows, so the
 comparison value is the (17, 2) entry, 11766218 (the bound of this folder, now also in the repo). The new bound is about 3.4 times that.

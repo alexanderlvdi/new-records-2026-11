@@ -1,4 +1,4 @@
-# Hales–Jewett lower bounds, two colours (and one three-colour cell)
+# Hales–Jewett lower bounds, two colours (and two three-colour cells)
 
 **Statement.** HJ(t, r) is the least n such that every r-colouring of {1..t}^n has a monochromatic
 combinatorial line. Each certificate here gives HJ(t, r) >= p + 1 for a prime p.
@@ -23,7 +23,11 @@ write out the colouring of [t]^p (too large) and it does not re-prove the propos
 | (17, 2) | 11766218 | 11766217 | 4363244 | Mouhib's certificate repo |
 | (18, 2) | 23646674 | 23646673 | 8525262 | Mouhib's certificate repo |
 | (19, 2) | 23699972 | 23699971 | 8525262 (the (18, 2) value) | Mouhib's certificate repo |
+| (17, 3) | 39999914 | 39999913 | no three-colour entry for t >= 11; 11766218 from (17, 2) | Mouhib's certificate repo |
 
+Added 3 Dec 2026: (17, 3), with p = 39999913, g = 5 and 17 residues. The repo has no three-colour record for t >= 11 (its
+largest is (10, 3) = 592598, re-read on 3 Dec 2026, no open pull requests). HJ(t, r) does not decrease as r grows, so the
+comparison value is the (17, 2) entry, 11766218 (the bound of this folder, now also in the repo). The new bound is about 3.4 times that.
 Added 30 Nov 2026: (19, 2). The repo has no row for t = 19, so the comparison value is its (18, 2) entry, since HJ(t, r)
 does not decrease as t grows. The new bound is 23699972, about 0.2% above the (18, 2) bound of this folder.
 Added 29 Nov 2026: (16, 2), (17, 2) and (18, 2), and better certificates for (13, 2) and (15, 2) (they were 319982 and
@@ -36,11 +40,11 @@ blow-up of a two-colour cell; the paper's own table has 6200 for (6, 3), 15662 f
 Cells with t >= 12 are only in the repo (it says they are new in a forthcoming preprint), not in the arXiv v1
 table. The (14, 2) improvement is small (0.05%); the others are larger, and (16, 2) to (18, 2) are more than 2.5 times the previous values.
 
-**Files.** `certificates.json` (the eleven certificates), `check_hj.py`, `verify.sh`.
+**Files.** `certificates.json` (the twelve certificates), `check_hj.py`, `verify.sh`.
 
 **Verify.** `python3 check_hj.py certificates.json` (about a minute). It first runs four controls (a bad set, a
 non-primitive g, a composite p, which must fail, and a row from the paper's Table 1, which must pass), then checks
-all eleven certificates and prints `VERDICT: PASS`.
+all twelve certificates and prints `VERDICT: PASS`.
 
 **Limits.** These are lower bounds for single cells only. Larger values may exist for the same cells; we did not
 search above these primes exhaustively.

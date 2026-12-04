@@ -16,6 +16,7 @@ as new results are verified.
 | <3,12,16> matrix multiplication with 431 products over the integers | 432 | `matmul-3x12x16/` in this repo |
 | T-count 47 for the GF(2^5) multiplier | 49 | `tcount-gf2-5/` in this repo |
 | Hypergraph partitions on titan23 circuits: LU230 k=4 eps 1 cut 5304, LU230 k=3 cut 4616, SLAM_spheric k=3 cut 2634, sparcT1_core k=4 cut 2168 (eps 2) | 5405, 4648, 2677, 2174 (UCSD/ABKGroup partitioning leaderboard) | `hgp-titan23/` in this repo |
+| Reducible progression-free set of size 40 in F_11^2 (rate 6.3246) | 36, the product {0..5} x {0..5} (rate 6, arXiv:2211.02588 digit set) | `f11-reducible-d2/` in this repo |
 
 The folders in this repo hold the certificate for each result, a short README with the claim and the previous
 best (with where I read it), and a checker that uses only the Python standard library and exact integer
@@ -29,6 +30,7 @@ arithmetic. The checkers do not depend on the code that found the certificates.
 | `matmul-3x12x16` | <3,12,16> with 431 products over the integers | 432 (FastMatrixMultiplication table, integer and ternary columns) | `check_scheme.py` |
 | `tcount-gf2-5` | T-count 47 for the GF(2^5) multiplier, Vandaele branch | 49 (arXiv:2603.29894, Table I) | `check_tcount.py` |
 | `hgp-titan23` | balanced partitions with 5304 (LU230, k=4, eps 1), 4616 (LU230, k=3), 2634 (SLAM_spheric, k=3) and 2168 (sparcT1_core, k=4) cut nets at eps 2 | 5405, 4648, 2677, 2174 (leaderboard at vlsicad.ucsd.edu/partitioning) | `check_hgp.py` |
+| `f11-reducible-d2` | reducible set with 40 points in F_11^2 | 36 (product of {0..5}, arXiv:2211.02588 digit set; no larger value seen in arXiv:2401.12802 or 2611.40206) | `check_reducible.py` |
 
 Previous bests were read from the live sources on 28-29 Nov 2026.
 
